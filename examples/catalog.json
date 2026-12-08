@@ -1,0 +1,10 @@
+{
+  "Зимний сад": [
+    {"title": "Winter Vase", "topics": ["pottery"]},
+    {"title": "Frosted Bowl", "topics": ["glass", "старое стекло"]},
+    {"title": "Bronze Pendant", "topics": ["metal"]}
+  ],
+  "Летний сад": [
+    {"title": "Summer Glass", "topics": ["glass"]}
+  ]
+}
